@@ -1,0 +1,482 @@
+{
+  "format": "dolphy-plugins-v1",
+  "count": 40,
+  "plugins": [
+    {
+      "id": 1,
+      "name": "HTML and CSS Previewer",
+      "version": "1.1.0",
+      "author": "ROCKET",
+      "description": {
+        "en": "Previews and renders HTML and CSS code or files in real time."
+      },
+      "file": "plugins/html_css_previewer/html_css_previewer.dolphyplugin",
+      "download_url": "https://raw.githubusercontent.com/Nixansdev/Dolphy-ES-Plugins/main/plugins/html_css_previewer/html_css_previewer.dolphyplugin",
+      "updated_at": "2026-11-28 00:00:00"
+    },
+    {
+      "id": 2,
+      "name": "BLE Guard",
+      "version": "1.0",
+      "author": "WinterBalls",
+      "description": {
+        "en": "Protects the phone against BLE spam using Shizuku."
+      },
+      "file": "plugins/ble_guard/ble_guard.dolphyplugin",
+      "download_url": "https://raw.githubusercontent.com/Nixansdev/Dolphy-ES-Plugins/main/plugins/ble_guard/ble_guard.dolphyplugin",
+      "updated_at": "2026-11-28 00:00:00"
+    },
+    {
+      "id": 3,
+      "name": "Morse Code",
+      "version": "1.2.0",
+      "author": "Create Plugin Dolphy",
+      "description": {
+        "en": "Converts messages to Morse code with sound, vibration, and screen."
+      },
+      "file": "plugins/morse_code/morse_code.dolphyplugin",
+      "download_url": "https://raw.githubusercontent.com/Nixansdev/Dolphy-ES-Plugins/main/plugins/morse_code/morse_code.dolphyplugin",
+      "updated_at": "2026-11-28 00:00:00"
+    },
+    {
+      "id": 4,
+      "name": "Infrared Transceiver",
+      "version": "2.1.1",
+      "author": "RamboDonaT (@Abamazanat)",
+      "description": {
+        "en": "Controls infrared devices, learns signals, and creates virtual remotes."
+      },
+      "file": "plugins/ir_transceiver/ir_transceiver.dolphyplugin",
+      "download_url": "https://raw.githubusercontent.com/Nixansdev/Dolphy-ES-Plugins/main/plugins/ir_transceiver/ir_transceiver.dolphyplugin",
+      "updated_at": "2026-11-28 00:00:00"
+    },
+    {
+      "id": 5,
+      "name": "GPT Agent",
+      "version": "2.0.0",
+      "author": "Claude",
+      "description": {
+        "en": "GPT assistant with API, streaming, reasoning, and device tools."
+      },
+      "file": "plugins/gpt_agent/gpt_agent.dolphyplugin",
+      "download_url": "https://raw.githubusercontent.com/Nixansdev/Dolphy-ES-Plugins/main/plugins/gpt_agent/gpt_agent.dolphyplugin",
+      "updated_at": "2026-11-28 00:00:00"
+    },
+    {
+      "id": 6,
+      "name": "Module Checker",
+      "version": "1.0.0",
+      "author": "Topzi",
+      "description": {
+        "en": "Shows available hardware modules and features."
+      },
+      "file": "plugins/module_checker/module_checker.dolphyplugin",
+      "download_url": "https://raw.githubusercontent.com/Nixansdev/Dolphy-ES-Plugins/main/plugins/module_checker/module_checker.dolphyplugin",
+      "updated_at": "2026-11-28 00:00:00"
+    },
+    {
+      "id": 7,
+      "name": "Root Signal Jammer v2",
+      "version": "2.0.0",
+      "author": "Colin",
+      "description": {
+        "en": "Root BLE, Wi-Fi, and IR tools with configurable duration and logs."
+      },
+      "file": "plugins/signal_jammer_root_v2/signal_jammer_root_v2.dolphyplugin",
+      "download_url": "https://raw.githubusercontent.com/Nixansdev/Dolphy-ES-Plugins/main/plugins/signal_jammer_root_v2/signal_jammer_root_v2.dolphyplugin",
+      "updated_at": "2026-11-28 00:00:00"
+    },
+    {
+      "id": 8,
+      "name": "Wi-Fi Wordlist Lab",
+      "version": "2.4.1",
+      "author": "DCA",
+      "description": {
+        "en": "Generates Wi-Fi wordlists based on the SSID."
+      },
+      "file": "plugins/wifi_wordlist_lab/wifi_wordlist_lab.dolphyplugin",
+      "download_url": "https://raw.githubusercontent.com/Nixansdev/Dolphy-ES-Plugins/main/plugins/wifi_wordlist_lab/wifi_wordlist_lab.dolphyplugin",
+      "updated_at": "2026-11-28 00:00:00"
+    },
+    {
+      "id": 9,
+      "name": "Metal Detector",
+      "version": "1.0.4",
+      "author": "@DobryyPIRATIK",
+      "description": {
+        "en": "Detects magnetic field variations using the phone's sensors."
+      },
+      "file": "plugins/metal_detector/metal_detector.dolphyplugin",
+      "download_url": "https://raw.githubusercontent.com/Nixansdev/Dolphy-ES-Plugins/main/plugins/metal_detector/metal_detector.dolphyplugin",
+      "updated_at": "2026-11-28 00:00:00"
+    },
+    {
+      "id": 10,
+      "name": "Wi-Fi Info",
+      "version": "1.0.0",
+      "author": "h3rovnik",
+      "description": {
+        "en": "Scans nearby Wi-Fi networks and shows SSID, BSSID, signal, channel, and encryption."
+      },
+      "file": "plugins/wifi_info/wifi_info.dolphyplugin",
+      "download_url": "https://raw.githubusercontent.com/Nixansdev/Dolphy-ES-Plugins/main/plugins/wifi_info/wifi_info.dolphyplugin",
+      "updated_at": "2026-11-28 00:00:00"
+    },
+    {
+      "id": 11,
+      "name": "Manual USB-C IR",
+      "version": "1.0.0",
+      "author": "CLAUDE & bsfwl",
+      "description": {
+        "en": "Manual sweep and support for USB-C dongles and built-in infrared modules."
+      },
+      "file": "plugins/MANUAL-IR/manual-ir.dolphyplugin",
+      "download_url": "https://raw.githubusercontent.com/Nixansdev/Dolphy-ES-Plugins/main/plugins/MANUAL-IR/manual-ir.dolphyplugin",
+      "updated_at": "2026-11-28 00:00:00"
+    },
+    {
+      "id": 12,
+      "name": "TV5A Remote",
+      "version": "2.1.0",
+      "author": "Create Plugin Dolphy",
+      "description": {
+        "en": "Infrared remote for TV5A and Sakura, with Wi-Fi control via ADB."
+      },
+      "file": "plugins/dolphy_tv5a_remote/dolphy_tv5a_remote.dolphyplugin",
+      "download_url": "https://raw.githubusercontent.com/Nixansdev/Dolphy-ES-Plugins/main/plugins/dolphy_tv5a_remote/dolphy_tv5a_remote.dolphyplugin",
+      "updated_at": "2026-11-28 00:00:00"
+    },
+    {
+      "id": 13,
+      "name": "USB-C IR Combo",
+      "version": "1.0.0",
+      "author": "Vortyx",
+      "description": {
+        "en": "Infrared reception and transmission using a single USB-C dongle."
+      },
+      "file": "plugins/usb_c_ir_combo/usb_c_ir_combo.dolphyplugin",
+      "download_url": "https://raw.githubusercontent.com/Nixansdev/Dolphy-ES-Plugins/main/plugins/usb_c_ir_combo/usb_c_ir_combo.dolphyplugin",
+      "updated_at": "2026-11-28 00:00:00"
+    },
+    {
+      "id": 14,
+      "name": "Battery Changer and GPS Simulator",
+      "version": "3.2.0",
+      "author": "Artpart_13",
+      "description": {
+        "en": "Visually changes battery level and GPS location using Shizuku."
+      },
+      "file": "plugins/gps_spoofer_shizuku_v2/gps_spoofer_shizuku_v2.dolphyplugin",
+      "download_url": "https://raw.githubusercontent.com/Nixansdev/Dolphy-ES-Plugins/main/plugins/gps_spoofer_shizuku_v2/gps_spoofer_shizuku_v2.dolphyplugin",
+      "updated_at": "2026-11-28 00:00:00"
+    },
+    {
+      "id": 15,
+      "name": "Dolphy AI Assistant",
+      "version": "1.0.0",
+      "author": "Create Plugin Dolphy",
+      "description": {
+        "en": "Assistant for chat, files, plugin creation, and infrared remotes."
+      },
+      "file": "plugins/dolphy_ai_assistant/dolphy_ai_assistant.dolphyplugin",
+      "download_url": "https://raw.githubusercontent.com/Nixansdev/Dolphy-ES-Plugins/main/plugins/dolphy_ai_assistant/dolphy_ai_assistant.dolphyplugin",
+      "updated_at": "2026-11-28 00:00:00"
+    },
+    {
+      "id": 16,
+      "name": "Hardware Status",
+      "version": "1.4",
+      "author": "Bluemod",
+      "description": {
+        "en": "Checks NFC, GPS, Wi-Fi, Bluetooth, USB, camera, root, and infrared."
+      },
+      "file": "plugins/hw_status_checker/hw_status_checker.dolphyplugin",
+      "download_url": "https://raw.githubusercontent.com/Nixansdev/Dolphy-ES-Plugins/main/plugins/hw_status_checker/hw_status_checker.dolphyplugin",
+      "updated_at": "2026-11-28 00:00:00"
+    },
+    {
+      "id": 17,
+      "name": "Fast WPA2 Checker",
+      "version": "10.8.1",
+      "author": "Security Researcher",
+      "description": {
+        "en": "Scans Wi-Fi networks and checks WPA2-PSK passwords."
+      },
+      "file": "plugins/fast_wifi_bruteforce/fast_wifi_bruteforce.dolphyplugin",
+      "download_url": "https://raw.githubusercontent.com/Nixansdev/Dolphy-ES-Plugins/main/plugins/fast_wifi_bruteforce/fast_wifi_bruteforce.dolphyplugin",
+      "updated_at": "2026-11-28 00:00:00"
+    },
+    {
+      "id": 18,
+      "name": "BT PWN Lab",
+      "version": "4.3",
+      "author": "Venice",
+      "description": {
+        "en": "BLE scanner, advanced Bluetooth tools, and root lab."
+      },
+      "file": "plugins/bt_pwn_lab/bt_pwn_lab.dolphyplugin",
+      "download_url": "https://raw.githubusercontent.com/Nixansdev/Dolphy-ES-Plugins/main/plugins/bt_pwn_lab/bt_pwn_lab.dolphyplugin",
+      "updated_at": "2026-11-28 00:00:00"
+    },
+    {
+      "id": 19,
+      "name": "BLE DEX MD3E Scanner",
+      "version": "1.0.0",
+      "author": "Dolphy",
+      "description": {
+        "en": "Detailed BLE scanner with built-in DEX analyzer."
+      },
+      "file": "plugins/ble_scanner_dex_md3e/ble_scanner_dex_md3e.dolphyplugin",
+      "download_url": "https://raw.githubusercontent.com/Nixansdev/Dolphy-ES-Plugins/main/plugins/ble_scanner_dex_md3e/ble_scanner_dex_md3e.dolphyplugin",
+      "updated_at": "2026-11-28 00:00:00"
+    },
+    {
+      "id": 20,
+      "name": "Network Audit Pro",
+      "version": "1.6.1",
+      "author": "Pinaplast",
+      "description": {
+        "en": "Audits home routers, web panels, Telnet, UPnP, and reports."
+      },
+      "file": "plugins/net_audit_pro/net_audit_pro.dolphyplugin",
+      "download_url": "https://raw.githubusercontent.com/Nixansdev/Dolphy-ES-Plugins/main/plugins/net_audit_pro/net_audit_pro.dolphyplugin",
+      "updated_at": "2026-11-28 00:00:00"
+    },
+    {
+      "id": 21,
+      "name": "WebSiteMe",
+      "version": "1.0.0",
+      "author": "h3rovnik",
+      "description": {
+        "en": "Compact web browser with bookmarks."
+      },
+      "file": "plugins/websiteme/websiteme.dolphyplugin",
+      "download_url": "https://raw.githubusercontent.com/Nixansdev/Dolphy-ES-Plugins/main/plugins/websiteme/websiteme.dolphyplugin",
+      "updated_at": "2026-11-28 00:00:00"
+    },
+    {
+      "id": 22,
+      "name": "BLE Radar Locator",
+      "version": "3.0.4",
+      "author": "Security Researcher",
+      "description": {
+        "en": "Locates BLE devices using signal, GPS, gyroscope, and radar."
+      },
+      "file": "plugins/ble_radar_locator/ble_radar_locator.dolphyplugin",
+      "download_url": "https://raw.githubusercontent.com/Nixansdev/Dolphy-ES-Plugins/main/plugins/ble_radar_locator/ble_radar_locator.dolphyplugin",
+      "updated_at": "2026-11-28 00:00:00"
+    },
+    {
+      "id": 23,
+      "name": "Anti-Device Detector",
+      "version": "1.0.0",
+      "author": "(Dolphy User) L1tWin",
+      "description": {
+        "en": "Reduces device visibility by turning off Bluetooth, Wi-Fi, NFC, and location."
+      },
+      "file": "plugins/anti_device_detector/anti_device_detector.dolphyplugin",
+      "download_url": "https://raw.githubusercontent.com/Nixansdev/Dolphy-ES-Plugins/main/plugins/anti_device_detector/anti_device_detector.dolphyplugin",
+      "updated_at": "2026-11-28 00:00:00"
+    },
+    {
+      "id": 24,
+      "name": "Network Discovery Pro",
+      "version": "1.0.0",
+      "author": "Dolphy ES",
+      "description": {
+        "en": "Controlled diagnostics for an authorized host, DNS, and specific ports without mass scanning."
+      },
+      "file": "plugins/network_discovery_pro/network_discovery_pro.dolphyplugin",
+      "download_url": "https://raw.githubusercontent.com/Nixansdev/Dolphy-ES-Plugins/main/plugins/network_discovery_pro/network_discovery_pro.dolphyplugin",
+      "updated_at": "2026-11-28 00:00:00"
+    },
+    {
+      "id": 25,
+      "name": "DNS / WHOIS / ASN Tools",
+      "version": "1.0.0",
+      "author": "Dolphy ES",
+      "description": {
+        "en": "DNS lookups and RDAP/WHOIS links for domains and IPs."
+      },
+      "file": "plugins/dns_whois_asn_tools/dns_whois_asn_tools.dolphyplugin",
+      "download_url": "https://raw.githubusercontent.com/Nixansdev/Dolphy-ES-Plugins/main/plugins/dns_whois_asn_tools/dns_whois_asn_tools.dolphyplugin",
+      "updated_at": "2026-11-28 00:00:00"
+    },
+    {
+      "id": 26,
+      "name": "HTTP and TLS Inspector",
+      "version": "1.0.0",
+      "author": "Dolphy ES",
+      "description": {
+        "en": "Inspects headers, response, and TLS certificate for an authorized URL."
+      },
+      "file": "plugins/http_tls_inspector/http_tls_inspector.dolphyplugin",
+      "download_url": "https://raw.githubusercontent.com/Nixansdev/Dolphy-ES-Plugins/main/plugins/http_tls_inspector/http_tls_inspector.dolphyplugin",
+      "updated_at": "2026-11-28 00:00:00"
+    },
+    {
+      "id": 27,
+      "name": "Android Permissions Inspector",
+      "version": "1.0.0",
+      "author": "Dolphy ES",
+      "description": {
+        "en": "Read-only lookup of packages and permissions via Android/Shizuku."
+      },
+      "file": "plugins/android_permissions_inspector/android_permissions_inspector.dolphyplugin",
+      "download_url": "https://raw.githubusercontent.com/Nixansdev/Dolphy-ES-Plugins/main/plugins/android_permissions_inspector/android_permissions_inspector.dolphyplugin",
+      "updated_at": "2026-11-28 00:00:00"
+    },
+    {
+      "id": 28,
+      "name": "Advanced BLE Analyzer",
+      "version": "1.0.0",
+      "author": "Dolphy ES",
+      "description": {
+        "en": "Analyzes BLE advertisements with consent and tests documented GATT services."
+      },
+      "file": "plugins/ble_advanced_analyzer/ble_advanced_analyzer.dolphyplugin",
+      "download_url": "https://raw.githubusercontent.com/Nixansdev/Dolphy-ES-Plugins/main/plugins/ble_advanced_analyzer/ble_advanced_analyzer.dolphyplugin",
+      "updated_at": "2026-11-28 00:00:00"
+    },
+    {
+      "id": 29,
+      "name": "Wi-Fi Lab Simulator",
+      "version": "1.0.0",
+      "author": "Dolphy ES",
+      "description": {
+        "en": "Simulates loads and calculates metrics without sending traffic or touching real networks."
+      },
+      "file": "plugins/wifi_lab_simulator/wifi_lab_simulator.dolphyplugin",
+      "download_url": "https://raw.githubusercontent.com/Nixansdev/Dolphy-ES-Plugins/main/plugins/wifi_lab_simulator/wifi_lab_simulator.dolphyplugin",
+      "updated_at": "2026-11-28 00:00:00"
+    },
+    {
+      "id": 30,
+      "name": "Bluetooth Audio Diagnostics",
+      "version": "1.0.0",
+      "author": "Dolphy ES",
+      "description": {
+        "en": "Shows Bluetooth capabilities and a diagnostic guide for your own paired devices."
+      },
+      "file": "plugins/bluetooth_audio_diagnostics/bluetooth_audio_diagnostics.dolphyplugin",
+      "download_url": "https://raw.githubusercontent.com/Nixansdev/Dolphy-ES-Plugins/main/plugins/bluetooth_audio_diagnostics/bluetooth_audio_diagnostics.dolphyplugin",
+      "updated_at": "2026-11-28 00:00:00"
+    },
+    {
+      "id": 31,
+      "name": "WiFi Stresser Lite",
+      "version": "1.0.0-safe",
+      "author": "Dolphy ES",
+      "description": {
+        "en": "Light offline simulation; sends no traffic and does not affect networks or devices."
+      },
+      "file": "plugins/wifi_stresser_lite/wifi_stresser_lite.dolphyplugin",
+      "download_url": "https://raw.githubusercontent.com/Nixansdev/Dolphy-ES-Plugins/main/plugins/wifi_stresser_lite/wifi_stresser_lite.dolphyplugin",
+      "updated_at": "2026-11-28 15:13:00"
+    },
+    {
+      "id": 32,
+      "name": "BT Killer",
+      "version": "1.0.0",
+      "author": "Ollie Bench",
+      "description": {
+        "en": "Mass Bluetooth attack: continuous discovery, pairing spam, connection bursts, and BLE flooding against everything in range."
+      },
+      "file": "plugins/bt_killer/bt_killer.dolphyplugin",
+      "download_url": "https://raw.githubusercontent.com/Nixansdev/Dolphy-ES-Plugins/main/plugins/bt_killer/bt_killer.dolphyplugin",
+      "updated_at": "2026-11-28 15:45:00"
+    },
+    {
+      "id": 33,
+      "name": "WiFi Stresser",
+      "version": "1.0.0",
+      "author": "Ollie Bench",
+      "description": {
+        "en": "Internal network stress: UDP flood, TCP connection burst, Slowloris, and mDNS/SSDP amplification against the LAN."
+      },
+      "file": "plugins/wifi_stresser/wifi_stresser.dolphyplugin",
+      "download_url": "https://raw.githubusercontent.com/Nixansdev/Dolphy-ES-Plugins/main/plugins/wifi_stresser/wifi_stresser.dolphyplugin",
+      "updated_at": "2026-11-28 15:45:00"
+    },
+    {
+      "id": 34,
+      "name": "Wifi Cracker",
+      "version": "1.0.0",
+      "author": "Ollie Bench",
+      "description": {
+        "en": "Offline WPA/WPA2 key auditing: parses pcap/hccapx/22000 captures and cracks the handshake via dictionary or brute force."
+      },
+      "file": "plugins/wifi_cracker/wifi_cracker.dolphyplugin",
+      "download_url": "https://raw.githubusercontent.com/Nixansdev/Dolphy-ES-Plugins/main/plugins/wifi_cracker/wifi_cracker.dolphyplugin",
+      "updated_at": "2026-11-28 15:45:00"
+    },
+    {
+      "id": 35,
+      "name": "Cam Sniper",
+      "version": "1.0.0",
+      "author": "Ollie Bench",
+      "description": {
+        "en": "Network camera hunter: scanning, ONVIF, default credentials, live preview, and frame recording."
+      },
+      "file": "plugins/cam_sniper/cam_sniper.dolphyplugin",
+      "download_url": "https://raw.githubusercontent.com/Nixansdev/Dolphy-ES-Plugins/main/plugins/cam_sniper/cam_sniper.dolphyplugin",
+      "updated_at": "2026-11-28 15:45:00"
+    },
+    {
+      "id": 36,
+      "name": "LAN Sniper",
+      "version": "1.0.0",
+      "author": "Ollie Bench",
+      "description": {
+        "en": "Full network map: all devices with type and icon, vendor, services, default credentials, and admin panel."
+      },
+      "file": "plugins/lan_sniper/lan_sniper.dolphyplugin",
+      "download_url": "https://raw.githubusercontent.com/Nixansdev/Dolphy-ES-Plugins/main/plugins/lan_sniper/lan_sniper.dolphyplugin",
+      "updated_at": "2026-11-28 15:45:00"
+    },
+    {
+      "id": 37,
+      "name": "Evil Twin",
+      "version": "1.0.0",
+      "author": "Ollie Bench",
+      "description": {
+        "en": "Clones a Wi-Fi network (same name) and spins up a fake captive portal that captures entered passwords."
+      },
+      "file": "plugins/evil_twin/evil_twin.dolphyplugin",
+      "download_url": "https://raw.githubusercontent.com/Nixansdev/Dolphy-ES-Plugins/main/plugins/evil_twin/evil_twin.dolphyplugin",
+      "updated_at": "2026-11-28 15:45:00"
+    },
+    {
+      "id": 38,
+      "name": "AudioJack",
+      "version": "1.0.0",
+      "author": "Ollie Bench",
+      "description": {
+        "en": "BLE headphone and speaker decoys to attract pairings, preset hopping, and RFCOMM connections."
+      },
+      "file": "plugins/audio_jack/audio_jack.dolphyplugin",
+      "download_url": "https://raw.githubusercontent.com/Nixansdev/Dolphy-ES-Plugins/main/plugins/audio_jack/audio_jack.dolphyplugin",
+      "updated_at": "2026-11-28 15:45:00"
+    },
+    {
+      "id": 39,
+      "name": "HID Payloads",
+      "version": "1.0.0",
+      "author": "Ollie Bench",
+      "description": {
+        "en": "Ducky Script payload library and editor ready for Dolphy Bad USB: automated keyboard with timing."
+      },
+      "file": "plugins/hid_payloads/hid_payloads.dolphyplugin",
+      "download_url": "https://raw.githubusercontent.com/Nixansdev/Dolphy-ES-Plugins/main/plugins/hid_payloads/hid_payloads.dolphyplugin",
+      "updated_at": "2026-11-28 15:45:00"
+    },
+    {
+      "id": 40,
+      "name": "PcPwner",
+      "version": "1.0.0",
+      "author": "Ollie Bench",
+      "description": {
+        "en": "Turns your phone into a Bluetooth keyboard and mouse to control a PC (Windows 11) without touching its keyboard."
+      },
+      "file": "plugins/pc_pwner/pc_pwner.dolphyplugin",
+      "download_url": "https://raw.githubusercontent.com/Nixansdev/Dolphy-ES-Plugins/main/plugins/pc_pwner/p
